@@ -1,0 +1,711 @@
+{
+ "descriptive": {
+  "sample_id": {
+   "type": "categorical",
+   "n": 60,
+   "n_missing": 0,
+   "n_unique": 60,
+   "frequencies": {
+    "control-01": 1,
+    "control-02": 1,
+    "control-03": 1,
+    "control-04": 1,
+    "control-05": 1,
+    "control-06": 1,
+    "control-07": 1,
+    "control-08": 1,
+    "control-09": 1,
+    "control-10": 1,
+    "control-11": 1,
+    "control-12": 1,
+    "control-13": 1,
+    "control-14": 1,
+    "control-15": 1,
+    "control-16": 1,
+    "control-17": 1,
+    "control-18": 1,
+    "control-19": 1,
+    "control-20": 1,
+    "low_dose-01": 1,
+    "low_dose-02": 1,
+    "low_dose-03": 1,
+    "low_dose-04": 1,
+    "low_dose-05": 1,
+    "low_dose-06": 1,
+    "low_dose-07": 1,
+    "low_dose-08": 1,
+    "low_dose-09": 1,
+    "low_dose-10": 1
+   },
+   "unit": null
+  },
+  "group": {
+   "type": "categorical",
+   "n": 60,
+   "n_missing": 0,
+   "n_unique": 3,
+   "frequencies": {
+    "control": 20,
+    "low_dose": 20,
+    "high_dose": 20
+   },
+   "unit": null
+  },
+  "conc": {
+   "n": 59,
+   "n_missing": 1,
+   "unit": "mg/L",
+   "mean": 4.9818983,
+   "sd": 0.75418153,
+   "se": 0.098186072,
+   "median": 5.021,
+   "q1": 4.502,
+   "q3": 5.479,
+   "iqr": 0.977,
+   "min": 2.985,
+   "max": 6.374,
+   "range": 3.389,
+   "cv": 0.15138437,
+   "skewness": -0.43906845,
+   "kurtosis": -0.25310749,
+   "ci95_mean": [
+    4.7853575,
+    5.1784391
+   ],
+   "ci_level": 0.95,
+   "n_total": 60,
+   "type": "numeric",
+   "sensitivity_excl_outliers": {
+    "n": 58,
+    "n_missing": 1,
+    "unit": "mg/L",
+    "mean": 5.0163276,
+    "sd": 0.71246364,
+    "se": 0.093551059,
+    "median": 5.0735,
+    "q1": 4.527,
+    "q3": 5.487,
+    "iqr": 0.96,
+    "min": 3.375,
+    "max": 6.374,
+    "range": 2.999,
+    "cv": 0.14202893,
+    "skewness": -0.28664602,
+    "kurtosis": -0.56190442,
+    "ci95_mean": [
+     4.8289948,
+     5.2036604
+    ],
+    "ci_level": 0.95
+   }
+  },
+  "response": {
+   "n": 56,
+   "n_missing": 4,
+   "unit": null,
+   "mean": 10.972321,
+   "sd": 18.705862,
+   "se": 2.499676,
+   "median": 11.215,
+   "q1": 9.44,
+   "q3": 13.525,
+   "iqr": 4.085,
+   "min": -98.0,
+   "max": 95.0,
+   "range": 193.0,
+   "cv": 1.7048227,
+   "skewness": -1.9633278,
+   "kurtosis": 27.322843,
+   "ci95_mean": [
+    5.9628587,
+    15.981784
+   ],
+   "ci_level": 0.95,
+   "n_total": 60,
+   "type": "numeric",
+   "sensitivity_excl_outliers": {
+    "n": 54,
+    "n_missing": 4,
+    "unit": null,
+    "mean": 11.434259,
+    "sd": 2.3706958,
+    "se": 0.32261083,
+    "median": 11.215,
+    "q1": 9.48,
+    "q3": 13.47,
+    "iqr": 3.99,
+    "min": 6.96,
+    "max": 15.97,
+    "range": 9.01,
+    "cv": 0.20733269,
+    "skewness": 0.1684407,
+    "kurtosis": -1.0309008,
+    "ci95_mean": [
+     10.787184,
+     12.081335
+    ],
+    "ci_level": 0.95
+   }
+  }
+ },
+ "inference": [
+  {
+   "outcome": "conc",
+   "unit": null,
+   "group_col": "group",
+   "levels": [
+    "control",
+    "high_dose",
+    "low_dose"
+   ],
+   "n_per_group": {
+    "control": 19,
+    "high_dose": 20,
+    "low_dose": 20
+   },
+   "assumptions": {
+    "normality": {
+     "control": {
+      "test": "none",
+      "n": 19,
+      "statistic": null,
+      "p": null,
+      "note": "样本量不足或 scipy 不可用，未做正态性检验；按非参数方法处理"
+     },
+     "high_dose": {
+      "test": "D'Agostino-Pearson K²",
+      "n": 20,
+      "statistic": 0.86958354,
+      "p": 0.64739946,
+      "z_skew": -0.82524848,
+      "z_kurt": -0.4342217,
+      "note": "scipy 不可用，使用 D'Agostino-Pearson 正态性检验；H0: 正态"
+     },
+     "low_dose": {
+      "test": "D'Agostino-Pearson K²",
+      "n": 20,
+      "statistic": 1.2204373,
+      "p": 0.54323208,
+      "z_skew": -0.91082553,
+      "z_kurt": -0.6251673,
+      "note": "scipy 不可用，使用 D'Agostino-Pearson 正态性检验；H0: 正态"
+     }
+    },
+    "levene": {
+     "test": "Brown-Forsythe (Levene center=median)",
+     "statistic": 0.76878845,
+     "df1": 2,
+     "df2": 56,
+     "p": 0.46840427,
+     "note": "H0: 各组方差相等；p<0.05 拒绝方差齐性"
+    }
+   },
+   "caveats": [
+    "观察性/测量数据只能说明差异或关联，不能单独证明因果。",
+    "统计显著不等于实际重要：需要同时看效应量大小与其置信区间。",
+    "若数据来自非随机抽样或存在未测量的混杂因素，结论的外推需谨慎。"
+   ],
+   "desc": {
+    "control": {
+     "n": 19,
+     "n_missing": 0,
+     "unit": null,
+     "mean": 5.0876842,
+     "sd": 0.67045499,
+     "se": 0.15381292,
+     "median": 5.199,
+     "q1": 4.6865,
+     "q3": 5.404,
+     "iqr": 0.7175,
+     "min": 3.605,
+     "max": 6.374,
+     "range": 2.769,
+     "cv": 0.13177999,
+     "skewness": -0.14806567,
+     "kurtosis": -0.17310375,
+     "ci95_mean": [
+      4.7645352,
+      5.4108332
+     ],
+     "ci_level": 0.95
+    },
+    "high_dose": {
+     "n": 20,
+     "n_missing": 0,
+     "unit": null,
+     "mean": 5.10505,
+     "sd": 0.72397932,
+     "se": 0.1618867,
+     "median": 5.184,
+     "q1": 4.662,
+     "q3": 5.57925,
+     "iqr": 0.91725,
+     "min": 3.551,
+     "max": 6.288,
+     "range": 2.737,
+     "cv": 0.1418163,
+     "skewness": -0.37212602,
+     "kurtosis": -0.68921811,
+     "ci95_mean": [
+      4.7662173,
+      5.4438827
+     ],
+     "ci_level": 0.95
+    },
+    "low_dose": {
+     "n": 20,
+     "n_missing": 0,
+     "unit": null,
+     "mean": 4.75825,
+     "sd": 0.8405366,
+     "se": 0.1879497,
+     "median": 4.8465,
+     "q1": 4.2565,
+     "q3": 5.33325,
+     "iqr": 1.07675,
+     "min": 2.985,
+     "max": 6.045,
+     "range": 3.06,
+     "cv": 0.17664826,
+     "skewness": -0.41192717,
+     "kurtosis": -0.78478698,
+     "ci95_mean": [
+      4.3648668,
+      5.1516332
+     ],
+     "ci_level": 0.95
+    }
+   },
+   "method": "Kruskal-Wallis（非正态/方差不齐）+ Dunn(Holm)",
+   "statistic": 2.2109901,
+   "df": 2,
+   "p": 0.33104696,
+   "effect_size": {
+    "name": "epsilon_squared",
+    "value": 0.038120518,
+    "ci95": [
+     0.0032336064,
+     0.23868071
+    ],
+    "magnitude": "小(0.01-0.06)",
+    "all": {
+     "epsilon_squared": 0.038120518
+    }
+   },
+   "posthoc": {
+    "method": "Dunn test（Holm 校正）",
+    "pairs": [
+     {
+      "group_a": "control",
+      "group_b": "high_dose",
+      "z": -0.25324656,
+      "p_raw": 0.80007769,
+      "p_holm": 0.80007769
+     },
+     {
+      "group_a": "control",
+      "group_b": "low_dose",
+      "z": 1.1280113,
+      "p_raw": 0.25931513,
+      "p_holm": 0.51863027
+     },
+     {
+      "group_a": "high_dose",
+      "group_b": "low_dose",
+      "z": 1.3993143,
+      "p_raw": 0.16171875,
+      "p_holm": 0.48515625
+     }
+    ]
+   },
+   "alternative_tests": {
+    "anova": {
+     "F": 1.3489759,
+     "p": 0.26780718
+    }
+   },
+   "raw": {
+    "anova": {
+     "method": "One-way ANOVA",
+     "statistic": 1.3489759,
+     "df1": 2,
+     "df2": 56,
+     "p": 0.26780718,
+     "ss_between": 1.5163206,
+     "ss_within": 31.473487,
+     "ss_total": 32.989807,
+     "ms_between": 0.75816029,
+     "ms_within": 0.56202655,
+     "eta_squared": 0.045963305,
+     "omega_squared": 0.011691387,
+     "cohen_f": 0.21949422,
+     "eta2_ci": [
+      0.0047586217,
+      0.24087411
+     ],
+     "note": "H0: 各组总体均值相等"
+    },
+    "kruskal": {
+     "method": "Kruskal-Wallis",
+     "statistic": 2.2109901,
+     "df": 2,
+     "p": 0.33104696,
+     "epsilon_squared": 0.038120518,
+     "epsilon2_ci": [
+      0.0032336064,
+      0.23868071
+     ],
+     "n": 59,
+     "k": 3,
+     "note": "H0: 各组分布位置相同；不要求正态性"
+    }
+   },
+   "outlier_flagged_rows": 1,
+   "sensitivity_excluding_outliers": {
+    "n": [
+     19,
+     20,
+     19
+    ],
+    "anova_f": 0.75173764,
+    "anova_p": 0.47632904,
+    "kruskal_H": 1.4893385,
+    "kruskal_p": 0.47489136
+   },
+   "conclusion": "在 α=0.05 下不足以拒绝 H0：未发现 conc 在 3 组间有统计学显著差异（Kruskal-Wallis（非正态/方差不齐）+ Dunn(Holm)，p=0.3310；epsilon_squared=0.0381）。不显著不等于证明无差异。 Holm 校正后 p=0.3310（族大小 m=2）。",
+   "interpretation": "control：n=19，均值 5.0877（SD 0.6705），中位数 5.1990（IQR 4.6865–5.4040）。high_dose：n=20，均值 5.1051（SD 0.7240），中位数 5.1840（IQR 4.6620–5.5793）。low_dose：n=20，均值 4.7583（SD 0.8405），中位数 4.8465（IQR 4.2565–5.3332）。主检验 Kruskal-Wallis（非正态/方差不齐）+ Dunn(Holm)：统计量=2.211，p=0.3310；效应量 epsilon_squared=0.0381（95%CI [0.0032, 0.2387]，属小(0.01-0.06)）。事后两两比较（Dunn test（Holm 校正），前 3 对）：high_dose vs low_dose: p_holm=0.4852；control vs low_dose: p_holm=0.5186；control vs high_dose: p_holm=0.8001。",
+   "p_holm": 0.33104696,
+   "p_bh": 0.33104696,
+   "significant_after_holm": false,
+   "marginal": true
+  },
+  {
+   "outcome": "response",
+   "unit": null,
+   "group_col": "group",
+   "levels": [
+    "control",
+    "high_dose",
+    "low_dose"
+   ],
+   "n_per_group": {
+    "control": 16,
+    "high_dose": 20,
+    "low_dose": 20
+   },
+   "assumptions": {
+    "normality": {
+     "control": {
+      "test": "none",
+      "n": 16,
+      "statistic": null,
+      "p": null,
+      "note": "样本量不足或 scipy 不可用，未做正态性检验；按非参数方法处理"
+     },
+     "high_dose": {
+      "test": "D'Agostino-Pearson K²",
+      "n": 20,
+      "statistic": 3.5537924,
+      "p": 0.16916238,
+      "z_skew": -0.91791884,
+      "z_kurt": -1.6465775,
+      "note": "scipy 不可用，使用 D'Agostino-Pearson 正态性检验；H0: 正态"
+     },
+     "low_dose": {
+      "test": "D'Agostino-Pearson K²",
+      "n": 20,
+      "statistic": 4.8653076,
+      "p": 0.08780351,
+      "z_skew": -0.54091809,
+      "z_kurt": -2.1383908,
+      "note": "scipy 不可用，使用 D'Agostino-Pearson 正态性检验；H0: 正态"
+     }
+    },
+    "levene": {
+     "test": "Brown-Forsythe (Levene center=median)",
+     "statistic": 2.3387309,
+     "df1": 2,
+     "df2": 53,
+     "p": 0.10632805,
+     "note": "H0: 各组方差相等；p<0.05 拒绝方差齐性"
+    }
+   },
+   "caveats": [
+    "观察性/测量数据只能说明差异或关联，不能单独证明因果。",
+    "统计显著不等于实际重要：需要同时看效应量大小与其置信区间。",
+    "若数据来自非随机抽样或存在未测量的混杂因素，结论的外推需谨慎。"
+   ],
+   "desc": {
+    "control": {
+     "n": 16,
+     "n_missing": 0,
+     "unit": null,
+     "mean": 8.034375,
+     "sd": 35.449366,
+     "se": 8.8623415,
+     "median": 9.285,
+     "q1": 8.7075,
+     "q3": 10.5975,
+     "iqr": 1.89,
+     "min": -98.0,
+     "max": 95.0,
+     "range": 193.0,
+     "cv": 4.412212,
+     "skewness": -0.82957776,
+     "kurtosis": 6.4727574,
+     "ci95_mean": [
+      -10.855259,
+      26.924009
+     ],
+     "ci_level": 0.95
+    },
+    "high_dose": {
+     "n": 20,
+     "n_missing": 0,
+     "unit": null,
+     "mean": 13.3005,
+     "sd": 1.9675271,
+     "se": 0.43995243,
+     "median": 13.61,
+     "q1": 11.8125,
+     "q3": 14.86,
+     "iqr": 3.0475,
+     "min": 9.55,
+     "max": 15.97,
+     "range": 6.42,
+     "cv": 0.14792881,
+     "skewness": -0.41524194,
+     "kurtosis": -1.1872267,
+     "ci95_mean": [
+      12.379669,
+      14.221331
+     ],
+     "ci_level": 0.95
+    },
+    "low_dose": {
+     "n": 20,
+     "n_missing": 0,
+     "unit": null,
+     "mean": 10.9945,
+     "sd": 1.9877665,
+     "se": 0.44447809,
+     "median": 11.35,
+     "q1": 9.39,
+     "q3": 12.3325,
+     "iqr": 2.9425,
+     "min": 7.57,
+     "max": 13.8,
+     "range": 6.23,
+     "cv": 0.18079644,
+     "skewness": -0.2420378,
+     "kurtosis": -1.3314101,
+     "ci95_mean": [
+      10.064197,
+      11.924803
+     ],
+     "ci_level": 0.95
+    }
+   },
+   "method": "Kruskal-Wallis（非正态/方差不齐）+ Dunn(Holm)",
+   "statistic": 20.466964,
+   "df": 2,
+   "p": 3.5946381e-05,
+   "effect_size": {
+    "name": "epsilon_squared",
+    "value": 0.37212662,
+    "ci95": [
+     0.17255495,
+     0.594893
+    ],
+    "magnitude": "大(>=0.14)",
+    "all": {
+     "epsilon_squared": 0.37212662
+    }
+   },
+   "posthoc": {
+    "method": "Dunn test（Holm 校正）",
+    "pairs": [
+     {
+      "group_a": "control",
+      "group_b": "high_dose",
+      "z": -4.4489639,
+      "p_raw": 8.6285503e-06,
+      "p_holm": 2.5885651e-05
+     },
+     {
+      "group_a": "control",
+      "group_b": "low_dose",
+      "z": -1.7891827,
+      "p_raw": 0.073585393,
+      "p_holm": 0.073585393
+     },
+     {
+      "group_a": "high_dose",
+      "group_b": "low_dose",
+      "z": 2.821124,
+      "p_raw": 0.0047855701,
+      "p_holm": 0.0095711403
+     }
+    ]
+   },
+   "alternative_tests": {
+    "anova": {
+     "F": 0.34386153,
+     "p": 0.71059709
+    }
+   },
+   "raw": {
+    "anova": {
+     "method": "One-way ANOVA",
+     "statistic": 0.34386153,
+     "df1": 2,
+     "df2": 53,
+     "p": 0.71059709,
+     "ss_between": 246.52261,
+     "ss_within": 18998.488,
+     "ss_total": 19245.011,
+     "ms_between": 123.26131,
+     "ms_within": 358.46204,
+     "eta_squared": 0.012809689,
+     "omega_squared": -0.023995823,
+     "cohen_f": 0.11391184,
+     "eta2_ci": [
+      0.0023834839,
+      0.52151086
+     ],
+     "note": "H0: 各组总体均值相等"
+    },
+    "kruskal": {
+     "method": "Kruskal-Wallis",
+     "statistic": 20.466964,
+     "df": 2,
+     "p": 3.5946381e-05,
+     "epsilon_squared": 0.37212662,
+     "epsilon2_ci": [
+      0.17255495,
+      0.594893
+     ],
+     "n": 56,
+     "k": 3,
+     "note": "H0: 各组分布位置相同；不要求正态性"
+    }
+   },
+   "outlier_flagged_rows": 2,
+   "sensitivity_excluding_outliers": {
+    "n": [
+     14,
+     20,
+     20
+    ],
+    "anova_f": 20.2002,
+    "anova_p": 3.4583025e-07,
+    "kruskal_H": 23.368571,
+    "kruskal_p": 8.42518e-06
+   },
+   "conclusion": "在 α=0.05 下拒绝 H0：response 在 3 组间差异有统计学意义（Kruskal-Wallis（非正态/方差不齐）+ Dunn(Holm)，统计量=20.467，p=3.59e-05；epsilon_squared=0.3721）。 Holm 校正后 p=7.19e-05（族大小 m=2）。",
+   "interpretation": "control：n=16，均值 8.0344（SD 35.4494），中位数 9.2850（IQR 8.7075–10.5975）。high_dose：n=20，均值 13.3005（SD 1.9675），中位数 13.6100（IQR 11.8125–14.8600）。low_dose：n=20，均值 10.9945（SD 1.9878），中位数 11.3500（IQR 9.3900–12.3325）。主检验 Kruskal-Wallis（非正态/方差不齐）+ Dunn(Holm)：统计量=20.467，p=3.59e-05；效应量 epsilon_squared=0.3721（95%CI [0.1726, 0.5949]，属大(>=0.14)）。事后两两比较（Dunn test（Holm 校正），前 3 对）：control vs high_dose: p_holm=2.59e-05；high_dose vs low_dose: p_holm=0.0096；control vs low_dose: p_holm=0.0736。",
+   "p_holm": 7.1892762e-05,
+   "p_bh": 7.1892762e-05,
+   "significant_after_holm": true,
+   "marginal": true
+  }
+ ],
+ "correlations": [
+  {
+   "x": "conc",
+   "y": "response",
+   "n": 55,
+   "pearson_r": 0.069169332,
+   "pearson_p": 0.61581329,
+   "pearson_ci95": [
+    -0.19979415,
+    0.3284395
+   ],
+   "spearman_rho": 0.060102094,
+   "spearman_p": 0.66291974,
+   "spearman_ci95": [
+    -0.29305817,
+    0.25987828
+   ],
+   "magnitude": "可忽略(<0.1)",
+   "pearson_p_bh": 0.61581329,
+   "spearman_p_bh": 0.66291974
+  }
+ ],
+ "regression": {
+  "method": "OLS 多元线性回归（含截距）",
+  "ok": true,
+  "n": 55,
+  "k_predictors": 1,
+  "df_resid": 53,
+  "r2": 0.0047843965,
+  "adj_r2": -0.013993256,
+  "f": 0.25479204,
+  "f_p": 0.61581329,
+  "rmse": 18.661027,
+  "rss": 19152.866,
+  "coefficients": [
+   {
+    "term": "intercept",
+    "estimate": 2.5912179,
+    "se": 16.809863,
+    "t": 0.15414866,
+    "p": 0.87807801,
+    "ci95": [
+     -31.125097,
+     36.307533
+    ]
+   },
+   {
+    "term": "conc",
+    "estimate": 1.6937363,
+    "se": 3.3554661,
+    "t": 0.5047693,
+    "p": 0.61581329,
+    "ci95": [
+     -5.0364765,
+     8.423949
+    ],
+    "std_beta": 0.069169332
+   }
+  ],
+  "standardized_coefs": {
+   "conc": 0.069169332
+  },
+  "residual_normality": {
+   "test": "D'Agostino-Pearson K²",
+   "n": 55,
+   "statistic": 56.942569,
+   "p": 4.3159676e-13,
+   "z_skew": -4.6219416,
+   "z_kurt": 5.9649162,
+   "note": "scipy 不可用，使用 D'Agostino-Pearson 正态性检验；H0: 正态"
+  },
+  "breusch_pagan": {
+   "lm": 0.28191687,
+   "df": 1,
+   "p": 0.59544758,
+   "r2_aux": 0.0051257612,
+   "method": "Breusch-Pagan LM (n*R², aux: e² ~ X)",
+   "note": "H0: 同方差；p<0.05 提示异方差"
+  },
+  "vif": {
+   "conc": 1.0
+  },
+  "max_vif": 1.0,
+  "condition_number_corr": 1.0,
+  "durbin_watson": 2.9479261,
+  "cohen_f2": 0.004807397,
+  "effect_size": {
+   "cohen_f2": 0.004807397,
+   "note": "R² 为解释方差比例；f²=R²/(1−R²)（0.02 小 / 0.15 中 / 0.35 大）"
+  },
+  "note": "线性回归假设：线性、独立、残差同方差与近似正态、无强多重共线性",
+  "outcome": "response",
+  "predictors": [
+   "conc"
+  ],
+  "n_used": 55
+ },
+ "categorical_association": []
+}
