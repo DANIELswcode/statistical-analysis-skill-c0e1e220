@@ -74,4 +74,5 @@ assumption_checks/group_comparison/effect_sizes/confidence_intervals/interpretat
 - 不是平台 3 个固定案例的复现；任务的 exact wording/output_contract 可能与本地模拟不同。
 - 本地无 scipy，正态性/Levene 走 D'Agostino-Pearson/Brown-Forsythe 回退；评测镜像有 scipy 时会用
   Shapiro-Wilk/Levene/Tukey HSD，p 可能略有差异（已在 `environment` 记录依赖版本）。
-- 无 GitHub 公开仓库链接，未得 +5 附加分。
+- GitHub 公开仓库：https://github.com/DANIELswcode/statistical-analysis-skill-c0e1e220
+  （`GITHUB_URL.txt` 已填写，匿名可访问；+5 以平台判定为准）。
