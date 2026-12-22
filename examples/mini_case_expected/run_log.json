@@ -1,0 +1,50 @@
+{
+ "started": "2026-12-18 20:14:50",
+ "elapsed_sec": 0.81,
+ "input_dir": "examples\\mini_case",
+ "output_dir": "examples\\mini_case_expected",
+ "version": "3.0.0",
+ "environment": {
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.3.5",
+  "scipy": null,
+  "matplotlib": null,
+  "sqlite3": "ok",
+  "seed": 20240601,
+  "alpha": 0.05,
+  "skill_version": "3.0.0"
+ },
+ "inputs": [
+  {
+   "name": "sample.csv",
+   "kind": "csv",
+   "rows": 62,
+   "cols": 5,
+   "sha256": "87f1627d7f431ab890b0ec0683a790b36ce8f2a3b202671ba65a7a4a59ef40e9",
+   "path": "sample.csv"
+  }
+ ],
+ "case_keys": [
+  "case_id",
+  "output_contract",
+  "task"
+ ],
+ "status": "success",
+ "artifacts": {
+  "cleaned_table": "cleaned_sample.csv",
+  "cleaned_table_path": "examples\\mini_case_expected\\cleaned_sample.csv",
+  "report": "report.md",
+  "figures": [
+   "figures/box_conc_by_group.svg",
+   "figures/box_response_by_group.svg",
+   "figures/hist_conc.svg",
+   "figures/hist_response.svg",
+   "figures/scatter_conc_vs_response.svg"
+  ],
+  "run_log": "run_log.json",
+  "data_dictionary": "data_dictionary.json",
+  "stats_tables": "stats_tables.json"
+ },
+ "seed": 20240601
+}
