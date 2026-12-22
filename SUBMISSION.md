@@ -146,5 +146,6 @@ $PY "$SKILL_DIR"/scripts/analyze.py --input /input --out /app/output \
 
 ### 诚实声明
 以上“好效果”本地对照均可复核，**不是平台/裁判给出的正式分数**；v3 的平台分数以提交后返回为准。
-本次没有可用 GitHub 公开仓库账号，未提供 `GITHUB_URL.txt`（不伪造链接，不计 +5 附加分）；
+GitHub 公开仓库：https://github.com/DANIELswcode/statistical-analysis-skill-c0e1e220
+（`GITHUB_URL.txt` 第一行即该链接，第二行 `SKILL.md`；匿名可访问）。
 未提交任何账号凭证或 API Key。真实 UCI 数据仅用于本地稳健性模拟，未作为预制答案写入 Skill。
