@@ -1,0 +1,13 @@
+{
+ "case_id": "mini-case-stats-001",
+ "task": "对 sample.csv 的实验室测量数据做统计分析与结果解读：先清洗（缺失、异常、重复、单位），再按 group 比较 conc 与 response 的组间差异，报告假设检验、效应量与 95% 置信区间，并解释结果。",
+ "output_contract": {
+  "cleaned_data": "清洗后的数据与质量报告",
+  "descriptive_statistics": "描述统计",
+  "group_comparison": "组间比较与假设检验",
+  "effect_sizes": "效应量",
+  "confidence_intervals": "置信区间",
+  "interpretation": "结果解释",
+  "reproducibility": "代码、日志与复算证据"
+ }
+}
