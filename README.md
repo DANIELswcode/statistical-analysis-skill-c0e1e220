@@ -1,5 +1,8 @@
 # 统计分析与结果解读 Skill（challenge-c0e1e220）v3.0.0
 
+**GitHub 公开仓库**：https://github.com/DANIELswcode/statistical-analysis-skill-c0e1e220
+（`GITHUB_URL.txt` 已填；匿名可读）
+
 一个可被 Agent 调用、可复算的科研统计分析 Skill：把带缺失码、哨兵值、重复记录、单位/类型混写的
 表格或 SQLite 数据库清洗到可统计状态；先做正态性与方差齐性检查再按分布与设计自动选检验方法；
 交付描述统计、效应量、95% 置信区间、多重比较校正、相关/OLS 回归与中文结果解释；
