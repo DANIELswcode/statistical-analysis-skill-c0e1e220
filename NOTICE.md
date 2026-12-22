@@ -9,7 +9,8 @@
 
 该公开仓库是本题（challenge-c0e1e220）同题的一个 v1 作品。本次以它为基线做了实质性修复与增强，
 **不代表原作者的官方版本，也不将原作者的公开链接冒充为本次提交的作品链接**；
-本提交未附 `GITHUB_URL.txt`（没有可用公开仓库账号，未伪造链接）。
+本提交已附 `GITHUB_URL.txt`，指向公开仓库
+https://github.com/DANIELswcode/statistical-analysis-skill-c0e1e220 （匿名可访问）。
 
 ## v3.0.0 的修改（第二轮复盘；全部见 CHANGELOG.md）
 
