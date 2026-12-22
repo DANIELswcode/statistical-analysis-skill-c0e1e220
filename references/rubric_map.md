@@ -20,8 +20,8 @@
 | | 异常处理 3 | `SKILL.md` §6；缺失率≥50%、最小分组 n<5、异常>10% 写 `uncertainty`；零方差/小样本 p=null+note；单位不明不猜写 `human_review`；顶层 try/except 写 failed result/report（traceback）；找不到数据不伪造 | `edge_tests` 零方差/极小样本/重度缺失；异常兜底代码路径；`default_uncertainty` 断言 |
 | 生态贡献 10 | 文档完整性 3 | `SKILL.md`、`README.md`、`SUBMISSION.md`、`references/{methods,contract_parsing,rubric_map}.md`、`CHANGELOG.md`、`NOTICE.md`、`LICENSE`、`TRACE_NOTES.md` | 本表即索引；文件数/大小合规（32 个文件、约 0.52MB、单文件 <500KB） |
 | | 资源可复用性 4 | `stats_core.py`（无 scipy 可跑）、`cleaning.py`、`loader.py`、`contract_parse.py` 均可独立导入；`eval/selftest.py`/`edge_tests.py` 作回归测试；`examples/mini_case` 可改成新数据 | `python eval/selftest.py`；`python eval/edge_tests.py`；`python eval/baseline_compare.py`；可跑任意 CSV/SQLite |
-| | 分享推广价值 3 | `README.md` 快速开始/结构/依赖/边界；`CHANGELOG.md` 公开迭代记录；`references/*` 可分享的规范与失败案例；`exports` 脚本记录 trace 来源 | 本提交无 GitHub 链接（无公开仓库账号，不伪造，+5 不得）；其余材料可匿名阅读 |
-| GitHub 链接 +5 | — | **未提供** `GITHUB_URL.txt` | 本机无 git/gh 凭据/账号；不伪造链接 |
+| | 分享推广价值 3 | `README.md` 快速开始/结构/依赖/边界；`CHANGELOG.md` 公开迭代记录；`references/*` 可分享的规范与失败案例；`exports` 脚本记录 trace 来源 | GitHub 公开仓库：https://github.com/DANIELswcode/statistical-analysis-skill-c0e1e220 （匿名可读） |
+| GitHub 链接 +5 | — | `GITHUB_URL.txt` 第一行：https://github.com/DANIELswcode/statistical-analysis-skill-c0e1e220 ；第二行：SKILL.md | 匿名 raw `SKILL.md` 已确认 HTTP 200，文件哈希一致 |
 
 ## 复跑入口
 
