@@ -1,0 +1,84 @@
+{
+ "case": "examples/mini_case",
+ "naive": {
+  "approach": "naive（不去重/不识别哨兵/缺失当 0/无假设检验/无效应量/无多重校正）",
+  "n_rows_used": 62,
+  "duplicates_removed": 0,
+  "sentinel_-999_entered_mean": true,
+  "mean_response": -5.6987,
+  "sd_response": 129.4569,
+  "assumption_tests_done": false,
+  "method_selection": "固定两两 t 检验（不检查分布与方差齐性）",
+  "effect_size_reported": false,
+  "confidence_interval_reported": false,
+  "multiple_comparison_corrected": false,
+  "cleaning_log": false,
+  "tests": [
+   {
+    "pair": "control vs high_dose",
+    "t": -1.113
+   },
+   {
+    "pair": "control vs low_dose",
+    "t": -1.064
+   },
+   {
+    "pair": "high_dose vs low_dose",
+    "t": 3.687
+   }
+  ]
+ },
+ "skill": {
+  "approach": "本 Skill（analyze.py）",
+  "n_rows_used": 60,
+  "n_used_in_response_stats": 56,
+  "duplicates_removed": 2,
+  "sentinel_-999_entered_mean": false,
+  "mean_response": 10.9723,
+  "sd_response": 18.7059,
+  "median_response": 11.215,
+  "assumption_tests_done": true,
+  "normality_p_by_group": {
+   "control": null,
+   "high_dose": 0.16916238,
+   "low_dose": 0.08780351
+  },
+  "levene_p": 0.10632805,
+  "method_selection": "Kruskal-Wallis（非正态/方差不齐）+ Dunn(Holm)",
+  "p_value": 3.5946381e-05,
+  "p_holm": 7.1892762e-05,
+  "effect_size": {
+   "name": "epsilon_squared",
+   "value": 0.37212662,
+   "ci95": [
+    0.17255495,
+    0.594893
+   ]
+  },
+  "confidence_interval_reported": true,
+  "multiple_comparison_corrected": true,
+  "cleaning_log": true,
+  "consistency_check_ok": true,
+  "figures": 5,
+  "scorecard_items": [
+   "描述统计",
+   "假设检验",
+   "自动选法",
+   "效应量+CI",
+   "多重比较校正",
+   "异常/缺失/重复留痕",
+   "可复算自检",
+   "图表",
+   "解释"
+  ]
+ },
+ "delta": {
+  "mean_response_abs_diff": 16.671,
+  "n_rows_used": -2,
+  "duplicates_removed_by_skill": 2,
+  "naive_keeps_sentinel_and_fills_missing_with_zero": true,
+  "skill_reports_assumption_tests": true,
+  "skill_reports_effect_size_and_ci": true,
+  "skill_corrects_multiple_comparisons": true
+ }
+}
