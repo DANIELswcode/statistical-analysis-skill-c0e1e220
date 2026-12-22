@@ -1,0 +1,143 @@
+{
+ "columns": [
+  {
+   "name": "sample_id",
+   "unit": null,
+   "type": "categorical",
+   "n_nonempty": 62,
+   "numeric_ratio": 0.0,
+   "date_ratio": 0.0,
+   "units_seen": {},
+   "unit_adopted_from_cells": null,
+   "n_missing": 0,
+   "missing_rate": 0.0,
+   "missing_reasons": {},
+   "n_outliers": 0
+  },
+  {
+   "name": "group",
+   "unit": null,
+   "type": "categorical",
+   "n_nonempty": 62,
+   "numeric_ratio": 0.0,
+   "date_ratio": 0.0,
+   "units_seen": {},
+   "unit_adopted_from_cells": null,
+   "n_missing": 0,
+   "missing_rate": 0.0,
+   "missing_reasons": {},
+   "n_outliers": 0
+  },
+  {
+   "name": "conc",
+   "unit": "mg/L",
+   "type": "numeric",
+   "n_nonempty": 62,
+   "numeric_ratio": 1.0,
+   "date_ratio": 0.0,
+   "units_seen": {
+    "cm": 1
+   },
+   "unit_adopted_from_cells": null,
+   "n_missing": 1,
+   "missing_rate": 0.0167,
+   "missing_reasons": {
+    "unit_mismatch": 1
+   },
+   "n_outliers": 1
+  },
+  {
+   "name": "response",
+   "unit": null,
+   "type": "numeric",
+   "n_nonempty": 60,
+   "numeric_ratio": 1.0,
+   "date_ratio": 0.0,
+   "units_seen": {
+    "tox": 1
+   },
+   "unit_adopted_from_cells": null,
+   "n_missing": 4,
+   "missing_rate": 0.0667,
+   "missing_reasons": {
+    "missing_token": 1,
+    "sentinel": 1,
+    "below_detection": 1,
+    "unit_unknown": 1
+   },
+   "n_outliers": 2
+  },
+  {
+   "name": "collection_date",
+   "unit": null,
+   "type": "date",
+   "n_nonempty": 62,
+   "numeric_ratio": 1.0,
+   "date_ratio": 1.0,
+   "units_seen": {},
+   "unit_adopted_from_cells": null,
+   "n_missing": 0,
+   "missing_rate": 0.0,
+   "missing_reasons": {},
+   "n_outliers": 0
+  }
+ ],
+ "duplicates": {
+  "exact": 2,
+  "near": 0,
+  "log": [
+   {
+    "row": 61,
+    "duplicate_of": 1,
+    "type": "exact",
+    "action": "dropped_id_based"
+   },
+   {
+    "row": 62,
+    "duplicate_of": 2,
+    "type": "exact",
+    "action": "dropped_id_based"
+   }
+  ],
+  "total_dropped": 2,
+  "total_flagged": 2,
+  "id_column": "sample_id",
+  "policy": "id_based_drop",
+  "note": "检测到近乎唯一的记录 ID，按 ID/重复行去重并逐条记录 row -> kept row"
+ },
+ "outliers": {
+  "conc": {
+   "n_flagged": 1,
+   "q1": 4.511,
+   "q3": 5.463,
+   "iqr": 0.952,
+   "fence_mild": [
+    3.083,
+    6.891
+   ],
+   "fence_extreme": [
+    1.655,
+    8.319
+   ],
+   "mad": 0.474,
+   "method": "IQR(1.5/3.0) + 修正z(MAD)>3.5"
+  },
+  "response": {
+   "n_flagged": 2,
+   "q1": 9.48,
+   "q3": 13.47,
+   "iqr": 3.99,
+   "fence_mild": [
+    3.495,
+    19.455
+   ],
+   "fence_extreme": [
+    -2.49,
+    25.44
+   ],
+   "mad": 1.89,
+   "method": "IQR(1.5/3.0) + 修正z(MAD)>3.5"
+  }
+ },
+ "unit_conversions": []
+}
